@@ -1,0 +1,6 @@
+{
+  "name": "Administrasi PAI SD — Kurikulum Merdeka",
+  "description": "Aplikasi web administrasi guru PAI dan Budi Pekerti SD Kurikulum Merdeka untuk pengelolaan rekap nilai, daftar hadir siswa, tujuan pembelajaran kelas 1-6, dan ekspor Excel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
